@@ -15,7 +15,7 @@ export default function Home() {
 
     </div>
         <nav className="flex items-center space-x-2 text-[#000000] text-sm">
-  <a href="/homepage" className="py-2 px-4 rounded-full bg-white text-[#000000] text-left hover:bg-[#1646D2] hover:text-white transition-colors">
+  <a href="/profile-company" className="py-2 px-4 rounded-full bg-white text-[#000000] text-left hover:bg-[#1646D2] hover:text-white transition-colors">
   Post a job
 </a>
 
